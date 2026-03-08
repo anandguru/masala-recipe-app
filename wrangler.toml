@@ -1,0 +1,7 @@
+name = "masala-recipe-app"
+compatibility_date = "2024-09-23"
+pages_build_output_dir = "."
+
+# Set CLAUDE_API_KEY as a secret in Cloudflare Pages:
+# Pages -> Project -> Settings -> Environment Variables
+# Name:  CLAUDE_API_KEY   Value: sk-ant-...
